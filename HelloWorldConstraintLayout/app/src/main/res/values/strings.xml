@@ -4,7 +4,7 @@
     <string name="title_text">Hello World\nVariations</string>
     <string name="subtitle_text">One greeting, three layout techniques. This app is built with ConstraintLayout.</string>
     <string name="greeting_1">Hello World! 👋</string>
-    <string name="greeting_2">Hello, Vishal! 🌟</string>
+    <string name="greeting_2">Hello, Rohith! 🌟</string>
     <string name="greeting_3">Welcome to Android! 🤖</string>
     <string name="greeting_4">Layouts are fun! 🎨</string>
     <string name="greeting_5">You did it! 🚀</string>
