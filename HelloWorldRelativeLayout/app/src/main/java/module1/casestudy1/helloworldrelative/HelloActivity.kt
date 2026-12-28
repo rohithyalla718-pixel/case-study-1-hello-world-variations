@@ -24,7 +24,7 @@ class HelloActivity : AppCompatActivity() {
         enableEdgeToEdge()
         setContentView(R.layout.activity_hello)
         Ui.setup(this)
-        val name = intent.getStringExtra("name") ?: "Vishal"
+        val name = intent.getStringExtra("name") ?: "Rohith"
         val hello = findViewById<TextView>(R.id.helloText)
         val counter = findViewById<TextView>(R.id.counterText)
         val button = findViewById<Button>(R.id.changeButton)
@@ -33,7 +33,7 @@ class HelloActivity : AppCompatActivity() {
             index = (index + 1) % greetings.size
             taps++
             hello.animate().alpha(0f).translationY(-14f).setDuration(140).withEndAction {
-                hello.text = getString(greetings[index]).replace("Vishal", name)
+                hello.text = getString(greetings[index]).replace("Rohith", name)
                 hello.translationY = 14f
                 hello.animate().alpha(1f).translationY(0f).setDuration(220).start()
             }.start()
