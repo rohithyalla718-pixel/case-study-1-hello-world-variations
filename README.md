@@ -165,7 +165,7 @@ case-study-1-hello-world-variations/
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Vishalyanamala27/case-study-1-hello-world-variations.git
+   git clone https://github.com/rohithyalla718-pixel/case-study-1-hello-world-variations.git
    ```
 2. Open **Android Studio** → **Open** → select one app folder, e.g.
    `HelloWorldConstraintLayout`.
